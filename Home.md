@@ -12,5 +12,5 @@ El sistema almacena de forma segura y organizada el historial médico completo d
 
 
 ## Referencias 
-template SRS
-essencial scrum
+1.template SRS
+2.essencial scrum
