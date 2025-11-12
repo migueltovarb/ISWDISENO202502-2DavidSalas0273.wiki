@@ -1,12 +1,12 @@
-# 🐾 Requerimientos Funcionales y No Funcionales – Vet Care Pro
+# Requerimientos Funcionales y No Funcionales – Vet Care Pro
 
-## 📘 Descripción General
+##  Descripción General
 El sistema **Vet Care Pro** busca digitalizar la gestión de una clínica veterinaria.  
 Permitirá registrar mascotas y dueños, agendar consultas y vacunas, emitir certificados y enviar recordatorios automáticos.
 
 ---
 
-## ⚙️ Requerimientos Funcionales
+## Requerimientos Funcionales
 
 | Nº | Requerimiento | Enlace al Issue |
 |----|----------------|----------------|
@@ -22,7 +22,7 @@ Permitirá registrar mascotas y dueños, agendar consultas y vacunas, emitir cer
 
 ---
 
-## 🧱 Requerimientos No Funcionales
+## Requerimientos No Funcionales
 
 | Nº | Requerimiento | Descripción | Enlace al Issue |
 |----|----------------|-------------|----------------|
@@ -44,7 +44,7 @@ Permitirá registrar mascotas y dueños, agendar consultas y vacunas, emitir cer
 
 ---
 
-## 📄 Autoría
+## Autoría
 **Proyecto:** Vet Care Pro  
 **Repositorio:** [https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git)  
 **Desarrollado por:** Equipo ISW Diseño 2025-02
