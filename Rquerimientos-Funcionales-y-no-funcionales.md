@@ -1,52 +1,51 @@
-# Requerimientos Funcionales y No Funcionales – Vet Care Pro
+# 🐾 Requerimientos Funcionales y No Funcionales – Vet Care Pro
 
-##  Descripción General
-El sistema **Vet Care Pro** tiene como objetivo digitalizar y automatizar la gestión de una clínica veterinaria.  
-Permitirá registrar mascotas y dueños, agendar consultas y vacunas, emitir certificados de vacunación y enviar recordatorios automáticos.
+## 📘 Descripción General
+El sistema **Vet Care Pro** busca digitalizar la gestión de una clínica veterinaria.  
+Permitirá registrar mascotas y dueños, agendar consultas y vacunas, emitir certificados y enviar recordatorios automáticos.
 
 ---
 
-##  Requerimientos Funcionales
+## ⚙️ Requerimientos Funcionales
 
-| Nº | Requerimiento | Descripción |
-|----|----------------|-------------|
-| **RF-001** | **Gestión de usuarios y roles** | El sistema debe permitir registrar, autenticar y autorizar usuarios con roles: *Administrador, Veterinario* y *Dueño de mascota*. |
-| **RF-002** | **Autenticación JWT** | El sistema debe implementar autenticación basada en tokens JWT para acceso seguro. |
-| **RF-003** | **Registro de mascotas** | Los dueños deben poder registrar, modificar, eliminar y consultar sus mascotas. |
-| **RF-004** | **Gestión de veterinarios** | El administrador debe poder registrar y administrar la información de los veterinarios. |
-| **RF-005** | **Agenda de consultas** | Los dueños deben poder agendar citas y los veterinarios deben poder aceptarlas o rechazarlas. |
-| **RF-006** | **Tipos de cita** | El sistema debe distinguir entre consultas generales y vacunaciones. |
-| **RF-007** | **Registro de vacunas** | Los veterinarios deben poder registrar vacunas aplicadas a cada mascota. |
-| **RF-008** | **Certificados de vacunación** | El sistema debe generar certificados PDF automáticamente al registrar una vacuna. |
-| **RF-009** | **Descarga de certificados** | Los certificados deben poder descargarse o visualizarse. |
-| **RF-010** | **Historial médico** | El sistema debe almacenar el historial médico completo de cada mascota. |
-| **RF-011** | **Recordatorios automáticos** | El sistema debe enviar recordatorios antes de citas o fechas de revacunación. |
-| **RF-012** | **Canales de notificación** | Las notificaciones deben poder enviarse por correo electrónico y ser escalables a SMS o WhatsApp. |
-| **RF-013** | **Configuración de recordatorios** | El usuario debe definir con cuántos días de anticipación desea recibir recordatorios. |
-| **RF-014** | **Conexión con MongoDB** | Todos los datos deben almacenarse en una base de datos MongoDB. |
-| **RF-015** | **Auto-push a Git** | El sistema debe incluir un servicio que haga `git add`, `commit` y `push` automáticamente ante cambios locales. |
-| **RF-016** | **README explicativo** | Debe existir un README en español que explique el uso, configuración y patrones aplicados. |
-| **RF-017** | **Patrones de diseño** | Se deben aplicar patrones como Builder, Factory, Singleton o Facade solo cuando sean necesarios. |
-| **RF-018** | **API REST** | Todas las operaciones deben exponerse mediante endpoints REST documentados (Swagger o SpringDoc). |
+| Nº | Requerimiento | Enlace al Issue |
+|----|----------------|----------------|
+| **RF-01** | [Gestión de usuarios y roles](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/1) | Permitir registrar, autenticar y autorizar usuarios con roles: Administrador, Veterinario y Dueño de mascota. |
+| **RF-02** | [Registro de mascotas](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/2) | Permitir registrar, modificar, eliminar y consultar mascotas asociadas a un dueño. |
+| **RF-03** | [Agendar consultas veterinarias](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/3) | Permitir agendar citas de consulta o vacunación verificando la disponibilidad del veterinario. |
+| **RF-04** | [Registro de vacunas y certificados](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/4) | Registrar vacunas aplicadas y generar automáticamente certificados PDF. |
+| **RF-05** | [Recordatorios automáticos](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/5) | Enviar recordatorios antes de consultas y revacunaciones. |
+| **RF-06** | [Historial médico de mascotas](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/6) | Guardar y mostrar el historial médico de cada mascota. |
+| **RF-07** | [Seguridad por roles](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/7) | Controlar acceso según el rol del usuario (OWNER, VET, ADMIN). |
+| **RF-08** | [Auto-push a Git remoto](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/8) | Subir automáticamente los cambios al repositorio remoto. |
+| **RF-09** | [Documentación y patrones de diseño](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/9) | Incluir README detallado con patrones aplicados. |
 
 ---
 
 ## 🧱 Requerimientos No Funcionales
 
-| Nº | Requerimiento | Descripción |
-|----|----------------|-------------|
-| **RNF-001** | **Lenguaje y Framework** | El backend debe estar desarrollado en **Java Spring Boot**. |
-| **RNF-002** | **Estructura del proyecto** | Todo el código debe ubicarse en una carpeta llamada `proyecto final`. |
-| **RNF-003** | **Repositorio remoto** | El sistema debe sincronizarse con: [https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git). |
-| **RNF-004** | **Código en inglés** | Todo el código, clases, variables y comentarios deben estar en inglés. |
-| **RNF-005** | **Documentación en español** | El README y la Wiki deben estar completamente en español y bien explicados. |
-| **RNF-006** | **Seguridad** | Los datos personales deben protegerse mediante JWT y cifrado. |
-| **RNF-007** | **Escalabilidad** | La arquitectura debe permitir la adición de nuevos módulos. |
-| **RNF-008** | **Disponibilidad** | El sistema debe estar disponible 24/7 y respaldar los datos de MongoDB. |
-| **RNF-009** | **Mantenibilidad** | El código debe seguir buenas prácticas y estar modularizado. |
-| **RNF-010** | **Rendimiento** | El sistema debe responder en menos de 2 segundos bajo carga normal. |
-| **RNF-011** | **Usabilidad** | Las API deben ser intuitivas, con respuestas JSON claras. |
-| **RNF-012** | **Portabilidad** | El sistema debe funcionar en entornos compatibles con Java 17+ y MongoDB. |
-| **RNF-013** | **Pruebas automáticas** | Se deben implementar pruebas unitarias y de integración con JUnit o Mockito. |
-| **RNF-014** | **Control de versiones** | Todo cambio debe registrarse automáticamente en Git mediante el auto-push. |
-| **RNF-015** | **Privacidad** | El acceso a los datos médicos de las mascotas debe estar limitado según el rol del usuario. |
+| Nº | Requerimiento | Descripción | Enlace al Issue |
+|----|----------------|-------------|----------------|
+| **RNF-01** | Lenguaje y Framework | El backend debe estar implementado en **Java Spring Boot**. | [Issue RNF-01](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/10) |
+| **RNF-02** | Estructura del proyecto | Todo el código debe residir dentro de la carpeta `proyecto final`. | [Issue RNF-02](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/11) |
+| **RNF-03** | Repositorio remoto | El sistema debe sincronizarse con [https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git) para control de versiones y auto-push. | [Issue RNF-03](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/12) |
+| **RNF-04** | Código en inglés | Todo el código, clases y comentarios deben estar en inglés. | [Issue RNF-04](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/13) |
+| **RNF-05** | Documentación en español | El README y la Wiki deben estar completamente en español. | [Issue RNF-05](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/14) |
+| **RNF-06** | Seguridad | Los datos personales deben protegerse mediante cifrado y autenticación JWT. | [Issue RNF-06](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/15) |
+| **RNF-07** | Escalabilidad | La arquitectura debe permitir agregar nuevos módulos sin reestructurar el sistema. | [Issue RNF-07](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/16) |
+| **RNF-08** | Disponibilidad | El sistema debe estar disponible 24/7 y con respaldo de datos en MongoDB. | [Issue RNF-08](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/17) |
+| **RNF-09** | Mantenibilidad | El código debe seguir buenas prácticas y patrones de diseño. | [Issue RNF-09](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/18) |
+| **RNF-10** | Rendimiento | El sistema debe responder en menos de 2 segundos bajo carga normal. | [Issue RNF-10](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/19) |
+| **RNF-11** | Usabilidad | Las API deben ser intuitivas y fáciles de consumir. | [Issue RNF-11](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/20) |
+| **RNF-12** | Portabilidad | Debe poder ejecutarse en cualquier entorno compatible con Java 17+ y MongoDB. | [Issue RNF-12](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/21) |
+| **RNF-13** | Pruebas automáticas | Se deben implementar pruebas unitarias e integración con JUnit o Mockito. | [Issue RNF-13](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/22) |
+| **RNF-14** | Control de versiones | Todo cambio debe registrarse automáticamente mediante el sistema de auto-push. | [Issue RNF-14](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/23) |
+| **RNF-15** | Privacidad | El acceso a datos médicos debe restringirse según el rol. | [Issue RNF-15](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273/issues/24) |
+
+---
+
+## 📄 Autoría
+**Proyecto:** Vet Care Pro  
+**Repositorio:** [https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git](https://github.com/migueltovarb/ISWDISENO202502-2DavidSalas0273.git)  
+**Desarrollado por:** Equipo ISW Diseño 2025-02
+
