@@ -1,4 +1,4 @@
-# Requerimientos Funcionales y No Funcionales – Vet Care Pro
+# Requerimientos Funcionales
 
 ### Descripción General
 
@@ -101,6 +101,163 @@ Vet Care Pro es un sistema diseñado para digitalizar y simplificar las operacio
 | **RF39** | Exportación | Exportar reportes a PDF o Excel. |
 
 ---
+
+# Requerimientos No Funcionales 
+
+# Requerimientos No Funcionales (RNF)
+
+Los siguientes RNF están redactados en formato de escenarios de calidad, siguiendo prácticas de ATAM e ISO 25010.
+
+---
+
+## **RNF1 – Usabilidad**
+**Calidad:** Usabilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Dueños de mascota, recepcionistas y veterinarios |
+| **Estímulo** | Necesidad de realizar tareas sin capacitación previa |
+| **Artefacto** | Interfaz web de VetCare Pro |
+| **Ambiente** | Uso diario desde escritorio, tablet o móvil |
+| **Respuesta** | Interfaz intuitiva, navegación coherente y retroalimentación clara |
+| **Medida de Respuesta** | 90% de usuarios pueden completar tareas sin asistencia |
+
+---
+
+## **RNF2 – Seguridad**
+**Calidad:** Seguridad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Administrador del sistema / Auditoría |
+| **Estímulo** | Intentos de acceso no autorizado o manipulación de datos clínicos |
+| **Artefacto** | Módulo de autenticación, autorización y datos sensibles |
+| **Ambiente** | Operación normal y accesos externos |
+| **Respuesta** | Contraseñas encriptadas, JWT, control de roles y registro de intentos |
+| **Medida de Respuesta** | 100% contraseñas en hash seguro + auditoría activa |
+
+---
+
+## **RNF3 – Escalabilidad**
+**Calidad:** Escalabilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Administrador / Infraestructura |
+| **Estímulo** | Aumento de usuarios, citas y consultas concurrentes |
+| **Artefacto** | Servidor de aplicación y base de datos |
+| **Ambiente** | Alta demanda y picos de uso |
+| **Respuesta** | Escalado sin degradación notable del servicio |
+| **Medida de Respuesta** | Latencia < 2s con al menos 500 usuarios concurrentes |
+
+---
+
+## **RNF4 – Compatibilidad**
+**Calidad:** Compatibilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Usuario final |
+| **Estímulo** | Acceso desde diferentes navegadores y dispositivos |
+| **Artefacto** | Interfaz web (HTML/CSS/JS) |
+| **Ambiente** | Chrome, Edge, Firefox, Safari (últimas 2 versiones) |
+| **Respuesta** | Visualización y funcionamiento correctos |
+| **Medida de Respuesta** | 100% de las funciones principales operativas |
+
+---
+
+## **RNF5 – Rendimiento**
+**Calidad:** Rendimiento  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Usuarios y monitoreo del sistema |
+| **Estímulo** | Consultas frecuentes como agendar citas o buscar mascotas |
+| **Artefacto** | API del servidor y base de datos |
+| **Ambiente** | Uso normal y picos de carga |
+| **Respuesta** | Consultas optimizadas, caché y paginación |
+| **Medida de Respuesta** | Respuesta promedio < 1s; carga inicial < 3s |
+
+---
+
+## **RNF6 – Mantenibilidad**
+**Calidad:** Mantenibilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Equipo de desarrollo |
+| **Estímulo** | Modificar o extender funcionalidades |
+| **Artefacto** | Código fuente y estructura del proyecto |
+| **Ambiente** | Desarrollo continuo |
+| **Respuesta** | Código modular, documentado y con separación por capas |
+| **Medida de Respuesta** | Nuevos módulos integrados sin modificar >10% del código existente |
+
+---
+
+## **RNF7 – Disponibilidad**
+**Calidad:** Disponibilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Usuarios y personal clínico |
+| **Estímulo** | Acceso en cualquier momento del día |
+| **Artefacto** | Servidor, base de datos y módulos críticos |
+| **Ambiente** | Producción 24/7 |
+| **Respuesta** | Sistema disponible con respaldo automático |
+| **Medida de Respuesta** | ≥ 99% uptime mensual |
+
+---
+
+## **RNF8 – Privacidad**
+**Calidad:** Privacidad y confidencialidad médica  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Dueños de mascotas / Veterinarios |
+| **Estímulo** | Intento de visualizar historial clínico sin permisos |
+| **Artefacto** | Módulo de historial y control de roles |
+| **Ambiente** | Operación normal y auditoría |
+| **Respuesta** | Acceso restringido a información médica confidencial |
+| **Medida de Respuesta** | 100% de accesos validados por rol |
+
+---
+
+## **RNF9 – Interoperabilidad**
+**Calidad:** Interoperabilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Administración / servicios externos |
+| **Estímulo** | Integración con APIs externas (email, SMS, pagos, QR) |
+| **Artefacto** | API REST del sistema |
+| **Ambiente** | Producción |
+| **Respuesta** | API bien documentada y modular |
+| **Medida de Respuesta** | 100% de endpoints documentados en Swagger/OpenAPI |
+
+---
+
+## **RNF10 – Portabilidad**
+**Calidad:** Portabilidad  
+**Versión:** 1.0
+
+| Atributo | Descripción |
+|---------|-------------|
+| **Fuente** | Equipo de despliegue |
+| **Estímulo** | Migración de entorno (local → AWS, GCP, Docker) |
+| **Artefacto** | Backend en Java Spring Boot |
+| **Ambiente** | Linux, Windows, Docker, Cloud |
+| **Respuesta** | Despliegue sin cambios en código |
+| **Medida de Respuesta** | Aplicación ejecutable con un solo comando |
+
 
 ## Autoría
 **Proyecto:** Vet Care Pro  
