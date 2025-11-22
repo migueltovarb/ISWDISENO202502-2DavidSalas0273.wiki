@@ -102,8 +102,6 @@ Vet Care Pro es un sistema diseñado para digitalizar y simplificar las operacio
 
 ---
 
-# Requerimientos No Funcionales 
-
 # Requerimientos No Funcionales (RNF)
 
 Los siguientes RNF están redactados en formato de escenarios de calidad, siguiendo prácticas de ATAM e ISO 25010.
