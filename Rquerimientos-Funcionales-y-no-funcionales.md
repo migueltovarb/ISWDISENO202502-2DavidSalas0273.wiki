@@ -1,6 +1,7 @@
 # Requerimientos Funcionales y No Funcionales – Vet Care Pro
 
-#Descripción General
+### Descripción General
+
 Vet Care Pro es un sistema diseñado para digitalizar y simplificar las operaciones de una clínica veterinaria. Permite gestionar dueños y mascotas, programar consultas y vacunas, generar certificados y enviar recordatorios automáticos de manera rápida, ordenada y segura.
 
 ---
