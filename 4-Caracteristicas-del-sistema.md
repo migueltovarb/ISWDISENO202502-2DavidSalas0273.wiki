@@ -1,72 +1,46 @@
-# 4.1 REGISTRO Y GESTIÓN DE USUARIOS
+### 4.1 REGISTRO Y GESTIÓN DE USUARIOS
 
-HU 001 - Registro de usuario mediante correo electrónico
-Permite a los dueños de mascotas y veterinarios registrarse utilizando su correo electrónico, estableciendo credenciales seguras de acceso.
+| ID | Nombre de la HU | Descripción |
+|----|-----------------|-------------|
+| HU 001 | Registro de usuario mediante correo electrónico | Permite a dueños y veterinarios registrarse con correo electrónico y crear credenciales seguras. |
+| HU 001.1 | Tratamiento de datos personales de usuarios | Asegura el manejo seguro y responsable de datos personales según normativas vigentes. |
+| HU 002 | Registro mediante redes sociales | Permite registro rápido mediante Google o Facebook. |
+| HU 003 | Activación de autenticación de dos factores (2FA) | Agrega seguridad mediante verificación adicional por SMS o correo. |
+| HU 004 | Recuperación de contraseña | Permite recuperar acceso mediante enlaces de restablecimiento. |
+| HU 005 | Creación de perfil de usuario | Permite completar perfil con datos personales y profesionales (para veterinarios). |
+| HU 006 | Edición de perfil de usuario | Permite actualizar datos personales, foto y preferencias. |
 
-HU 001.1 - Tratamiento de datos personales de usuarios
-Garantiza la gestión responsable y segura de los datos personales de los usuarios (nombre, correo, teléfono, dirección), cumpliendo con las normativas de protección de datos.
+### 4.2 GESTIÓN DE MASCOTAS Y CITAS
 
-HU 002 - Registro mediante redes sociales
-Permite el registro rápido a través de plataformas como Google o Facebook, facilitando la creación de cuenta.
+| ID | Nombre de la HU | Descripción |
+|----|-----------------|-------------|
+| HU 007 | Registro de mascotas | Permite registrar una o varias mascotas con su información clínica y general. |
+| HU 008 | Visualización y gestión de mascotas | Permite editar, eliminar datos y consultar historial clínico. |
+| HU 009 | Solicitud de cita veterinaria | Permite agendar citas seleccionando veterinario, fecha y motivo. |
+| HU 010 | Confirmación y recordatorio de cita | Envía notificaciones automáticas al dueño y al veterinario. |
+| HU 011 | Gestión de citas (editar, cancelar, reprogramar) | Permite modificar o cancelar citas agendadas. |
 
-HU 003 - Activación de autenticación de dos factores (2FA)
-Aumenta la seguridad del sistema mediante la verificación adicional por código SMS o correo electrónico.
+### 4.3 SERVICIOS, PRODUCTOS Y PAGOS
 
-HU 004 - Recuperación de contraseña
-Facilita la recuperación segura del acceso mediante correo de restablecimiento.
+| ID | Nombre de la HU | Descripción |
+|----|-----------------|-------------|
+| HU 012 | Visualización de servicios veterinarios | Muestra los servicios disponibles, precios y descripciones. |
+| HU 013 | Compra de productos veterinarios | Permite adquirir alimentos, medicinas y accesorios desde la plataforma. |
+| HU 014 | Realización de pagos | Permite pagar mediante PayPal, Paysent u otros medios seguros. |
+| HU 015 | Generación y visualización de recibos de pago | Emite comprobante digital de la transacción con opción de descarga. |
 
-HU 005 - Creación de perfil de usuario (cliente o veterinario)
-Permite que los usuarios completen su perfil con información relevante: datos personales, experiencia profesional (para veterinarios) y datos de sus mascotas (para clientes).
+### 4.4 HISTORIA CLÍNICA Y REPORTES
 
-HU 006 - Edición de perfil de usuario
-Ofrece la posibilidad de actualizar información personal, fotos de perfil y preferencias del usuario.
+| ID | Nombre de la HU | Descripción |
+|----|-----------------|-------------|
+| HU 016 | Creación de historia clínica | Permite registrar diagnósticos, tratamientos, vacunas y evolución del paciente. |
+| HU 017 | Visualización del historial clínico | Permite consultar los antecedentes médicos completos de la mascota. |
+| HU 018 | Generación de reportes médicos | Genera reportes descargables para uso interno o entrega al cliente. |
 
-# 4.2 GESTIÓN DE MASCOTAS Y CITAS
+### 4.5 COMUNICACIÓN Y NOTIFICACIONES
 
-HU 007 - Registro de mascotas
-Permite a los usuarios registrar una o varias mascotas con su respectiva información (nombre, especie, raza, edad, vacunas, historial médico).
+| ID | Nombre de la HU | Descripción |
+|----|-----------------|-------------|
+| HU 019 | Sistema de mensajería interna | Permite comunicación directa entre usuario y veterinario. |
+| HU 020 | Sistema de notificaciones en tiempo real | Envía alertas sobre citas, mensajes, promociones o novedades. |
 
-HU 008 - Visualización y gestión de mascotas registradas
-Permite editar o eliminar los datos de las mascotas y consultar su historial clínico.
-
-HU 009 - Solicitud de cita veterinaria
-Permite agendar citas con veterinarios disponibles, seleccionando fecha, hora y motivo de la consulta.
-
-HU 010 - Confirmación y recordatorio de cita
-Envía notificaciones automáticas de confirmación y recordatorio al usuario y veterinario.
-
-HU 011 - Gestión de citas (editar, cancelar, reprogramar)
-Permite tanto al cliente como al veterinario modificar o cancelar citas previamente agendadas.
-
-# 4.3 SERVICIOS, PRODUCTOS Y PAGOS
-
-HU 012 - Visualización de servicios veterinarios
-Muestra al usuario los servicios disponibles (consultas, vacunación, peluquería, guardería, etc.) con sus precios y descripciones.
-
-HU 013 - Compra de productos veterinarios
-Permite la compra de productos como alimentos, medicinas o accesorios directamente desde la plataforma.
-
-HU 014 - Realización de pagos
-Permite realizar pagos mediante plataformas como PayPal o Paysent, garantizando seguridad en las transacciones.
-
-HU 015 - Generación y visualización de recibos de pago
-El sistema emite un comprobante digital de la transacción realizada, con opción de descarga en PDF.
-
-# 4.4 HISTORIA CLÍNICA Y REPORTES
-
-HU 016 - Creación de historia clínica de mascota
-Permite al veterinario registrar diagnósticos, tratamientos, vacunas y evolución del paciente.
-
-HU 017 - Visualización del historial clínico
-Permite al usuario consultar los antecedentes médicos y tratamientos de su mascota.
-
-HU 018 - Generación de reportes médicos
-Facilita la creación de reportes descargables para uso interno o entrega al dueño.
-
-# 4.5 COMUNICACIÓN Y NOTIFICACIONES
-
-HU 019 - Sistema de mensajería interna
-Permite la comunicación directa entre usuario y veterinario dentro de la plataforma.
-
-HU 020 - Sistema de notificaciones en tiempo real
-Envía alertas sobre citas próximas, promociones, nuevos servicios o mensajes recibidos.
